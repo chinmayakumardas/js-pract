@@ -2,7 +2,7 @@
 
 **Goal:** Understand what happens when JavaScript runs your code.
 
-## JavaScript Engine
+## JavaScript Engine...
 
 JavaScript runs inside a **JavaScript engine**.
 
