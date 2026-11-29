@@ -89,7 +89,7 @@ Without `break`, the next cases may also execute.
 
 ### `default`
 
-Runs when **no case matches**.
+Runs when **no case matches**...
 
 ## Quick Revision
 
