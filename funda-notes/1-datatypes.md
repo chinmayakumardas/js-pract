@@ -5,7 +5,7 @@ JS data types:
 1. **Primitive** – 7 types
 2. **Non-Primitive / Reference**
 
-## Primitive
+## Primitive.....
 
 * **Number** → `10`, `10.5`
 * **BigInt** → large integers, add `n`: `123456789n`
