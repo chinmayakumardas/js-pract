@@ -5,7 +5,7 @@ const { exec } = require("child_process");
 
 const PORT = 3000;
 const folder = __dirname;
-///
+///....
 const server = http.createServer((req, res) => {
     if (req.url !== "/") {
         res.writeHead(404);
