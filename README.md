@@ -12,7 +12,7 @@ A structured path for learning JavaScript by **understanding, practicing, and co
 
 ---
 
-## Phase 2 — Functions, Arrays & Objects
+## Phase 2 — Functions, Arrays & Objects..
 
 **Goal:** Learn how to organize logic and data. This is where you start writing "real" programs.
 
