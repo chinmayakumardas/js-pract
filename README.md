@@ -24,7 +24,7 @@ A structured path for learning JavaScript by **understanding, practicing, and co
 
 **Goal:** Understand what is actually happening when JavaScript runs your code.
 
-📁 [BTS%20js-notes](./BTS%20js-notes)
+📁 [BTS%20js-notes](./BTS%20js-notes)...
 
 ---
 
